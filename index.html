@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1º Diplomado Latinoamericano en Odontología Veterinaria – F&G</title>
+  <meta name="description" content="Primera edición del Diplomado Latinoamericano en Odontología Veterinaria (perros y gatos) de F&G. 12 módulos, 40+ clases, 8 meses de acceso, 5 auspicios, 100% online. Certificado con aval internacional."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a2e0e6ad8b.js" crossorigin="anonymous"></script>
+  <style>
+    :root{ --gold:#D4AF37; --cyan:#2EC5CE; --blue:#1E40AF }
+    html,body{font-family:'Inter',sans-serif} html{scroll-behavior:smooth;scroll-padding-top:90px}
+    .tag{background:linear-gradient(90deg,#06b6d433,#93c5fd33);border:1px solid rgba(255,255,255,.12)}
+    .glass{background:rgba(255,255,255,.06);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12)}
+    .section{scroll-margin-top:80px}
+    .speaker-img{width:100%;aspect-ratio:3/4;height:auto;object-fit:cover;object-position:center;background:#0b1220}
+    .hero-grid{background:radial-gradient(1200px 500px at 10% -10%, rgba(46,197,206,.14), transparent 60%),
+                           radial-gradient(1000px 400px at 90% 10%, rgba(212,175,55,.12), transparent 60%)}
+    .navlink{transition:color .2s ease}
+    .navlink:hover{color:#67e8f9}
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#intro" class="flex items-center gap-3">
+        <img src="https://i.imgur.com/3Cln6GU.png" alt="F&G Logo" class="w-10 h-10 object-contain drop-shadow"/>
+        <span class="font-extrabold tracking-tight hidden sm:inline">Odontología Veterinaria</span>
+      </a>
+      <button id="menuBtn" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded glass" aria-label="Abrir menú">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav id="mainNav" class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#intro" class="navlink">Inicio</a>
+        <a href="#proposito" class="navlink">¿Por qué?</a>
+        <a href="#auspicios" class="navlink">Auspicios</a>
+        <a href="#conferencistas" class="navlink">Conferencistas</a>
+        <a href="#estructura" class="navlink">Estructura</a>
+        <a href="#beneficios" class="navlink">Beneficios</a>
+        <a href="#inversion" class="navlink">Promoción e inversión</a>
+        <a href="#programa" class="navlink">Programa</a>
+        <a href="#faq" class="navlink">FAQ</a>
+      </nav>
+      <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank"  rel="noopener noreferrer"  class="ml-3 hidden sm:inline-flex items-center gap-2 bg-[color:var(--gold)] text-slate-900 font-bold px-3 py-2 rounded hover:brightness-110 transition"><i class="fa-brands fa-whatsapp"></i> Reservar</a>
+    </div>
+    <!-- mobile drawer -->
+    <div id="drawer" class="hidden md:hidden border-t border-white/10 bg-slate-950/95 backdrop-blur">
+      <div class="max-w-7xl mx-auto px-4 py-3 grid grid-cols-2 gap-3 text-sm">
+        <a href="#intro" class="navlink">Inicio</a>
+        <a href="#proposito" class="navlink">¿Por qué?</a>
+        <a href="#auspicios" class="navlink">Auspicios</a>
+        <a href="#conferencistas" class="navlink">Conferencistas</a>
+        <a href="#estructura" class="navlink">Estructura</a>
+        <a href="#beneficios" class="navlink">Beneficios</a>
+        <a href="#inversion" class="navlink">Promoción e inversión</a>
+        <a href="#programa" class="navlink">Programa</a>
+        <a href="#faq" class="navlink">FAQ</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="intro" class="section relative overflow-hidden hero-grid">
+    <img src="https://i.imgur.com/g9iEX1B.jpg" onerror="this.src='https://source.unsplash.com/1920x1080/?veterinary,dentistry,dog,cat,clinic';" alt="Fondo odontología veterinaria (perros y gatos)" class="absolute inset-0 w-full h-full object-cover opacity-35">
+    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/50 to-transparent"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 py-20 md:py-28">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 tag rounded-full px-3 py-1 text-xs uppercase tracking-wider">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          22 Sep – 7 Dic 2025 · 100% Online · 1ª edición
+        </div>
+        <h1 class="mt-5 text-4xl md:text-5xl font-extrabold leading-tight tracking-tight">
+          <span class="block">1º Diplomado Latinoamericano</span>
+          <span class="block">en Odontología Veterinaria</span>
+          <span class="block text-cyan-300 text-xl md:text-2xl font-semibold mt-2">Perros y gatos · Certificación con aval internacional</span>
+        </h1>
+        <p class="mt-5 text-base md:text-lg text-slate-300 max-w-2xl">
+          Actualízate en una de las áreas con mayor proyección clínica y de diferenciación profesional. Domina <strong>casos reales</strong>, <strong>protocolos actuales</strong> y una ruta <strong>paso a paso</strong> para diagnosticar, tratar y comunicar con seguridad. Acceso por <strong>8 meses</strong>.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="https://checkout.wompi.co/l/VPOS_mUXCiU" target="_blank"  rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[color:var(--gold)] text-slate-900 font-bold px-6 py-3 rounded-lg hover:brightness-110 transition"><i class="fa-brands fa-whatsapp"></i> Inscribirme ahora</a>
+          <a href="#programa" class="navlink inline-flex items-center gap-2 glass px-6 py-3 rounded-lg hover:bg-white/10 transition" title="Ir a Programa académico"> <i class="fa-solid fa-list-check"></i>Ver programa</a>
+        </div>
+        <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl">
+          <div class="glass rounded-lg p-3 text-center">
+            <div class="text-2xl font-extrabold text-cyan-300">12</div>
+            <div class="text-xs text-slate-300">Módulos</div>
+          </div>
+          <div class="glass rounded-lg p-3 text-center">
+            <div class="text-2xl font-extrabold text-cyan-300">40+</div>
+            <div class="text-xs text-slate-300">Clases</div>
+          </div>
+          <div class="glass rounded-lg p-3 text-center">
+            <div class="text-2xl font-extrabold text-cyan-300">8</div>
+            <div class="text-xs text-slate-300">Meses de acceso</div>
+          </div>
+          <div class="glass rounded-lg p-3 text-center">
+            <div class="text-2xl font-extrabold text-cyan-300">5</div>
+            <div class="text-xs text-slate-300">Auspicios</div>
+          </div>
+        </div>
+        <div class="mt-6 inline-flex items-center gap-2 text-sm text-slate-300">
+          <i class="fa-solid fa-award text-[color:var(--gold)]"></i>
+          Certificado firmado por la Dra. Theresa Fossum · 1ª edición F&G
+        </div>
+        <!-- Contador preventa opcional -->
+        <div class="mt-6 text-sm text-slate-300">
+          <span class="opacity-80">Cierre de preventa en:</span>
+          <span id="countdown" class="ml-2 font-bold text-cyan-300">—</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ¿POR QUÉ ESTAMOS AQUÍ? -->
+  <section id="proposito" class="section py-14 bg-slate-900 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">¿Por qué estamos aquí?</h2>
+      <p class="mt-3 text-center text-slate-300 max-w-3xl mx-auto">
+        Para actualizarte de forma integral en <strong>odontología veterinaria</strong>, un área con alta demanda clínica y oportunidad de diferenciación. Formato pensado para profesionales en ejercicio: clases en vivo con casos, grabaciones on-demand y plataforma Moodle con materiales.
+      </p>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="glass rounded-2xl p-6">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-calendar-days text-cyan-300 text-xl mt-1"></i>
+            <div>
+              <h3 class="font-bold text-white">Formato</h3>
+              <p class="text-slate-300 text-sm mt-1">12 módulos · 40+ clases en vivo · acceso 8 meses.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-tooth text-cyan-300 text-xl mt-1"></i>
+            <div>
+              <h3 class="font-bold text-white">Metodología</h3>
+              <p class="text-slate-300 text-sm mt-1">Casos clínicos, radiología, checklists y guías descargables.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-award text-cyan-300 text-xl mt-1"></i>
+            <div>
+              <h3 class="font-bold text-white">Certificación</h3>
+              <p class="text-slate-300 text-sm mt-1">Firma digital de la Dra. Theresa Fossum y aval internacional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AUSPICIOS -->
+  <section id="auspicios" class="section py-14 bg-slate-900 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">Auspicios y aval internacional</h2>
+      <p class="mt-3 text-center text-slate-300">5 importantes auspicios de Europa, Norteamérica y Latinoamérica avalan este diplomado.</p>
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 items-stretch">
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-3 ring-1 ring-black/5 flex items-center justify-center h-20">
+          <img loading="lazy" src="https://i.imgur.com/6GdnBu2.png" alt="Dr. Fossum's Pet Care" class="max-h-12 w-auto object-contain"/>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-3 ring-1 ring-black/5 flex items-center justify-center h-20">
+          <img loading="lazy" src="https://i.imgur.com/UGH9E3P.png" alt="Universidad de Zaragoza" class="max-h-12 w-auto object-contain"/>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-3 ring-1 ring-black/5 flex items-center justify-center h-20">
+          <img loading="lazy" src="https://i.imgur.com/0WysWlO.png" alt="Universidad Andrés Bello" class="max-h-12 w-auto object-contain"/>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-3 ring-1 ring-black/5 flex items-center justify-center h-20">
+          <img loading="lazy" src="https://i.imgur.com/aggtchS.png" alt="SLEV" class="max-h-12 w-auto object-contain"/>
+        </div>
+        <div class="bg-white/80 backdrop-blur-sm rounded-xl p-3 ring-1 ring-black/5 flex items-center justify-center h-20">
+          <img loading="lazy" src="https://i.imgur.com/AvK3c16.png" alt="SOCHIEPA" class="max-h-12 w-auto object-contain"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONFERENCISTAS -->
+  <section id="conferencistas" class="section py-16 bg-slate-900 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">Conferencistas</h2>
+      <p class="mt-3 text-center text-slate-300 max-w-3xl mx-auto">Equipo docente con trayectoria en odontología veterinaria: periodoncia, radiología dental, exodoncia, endodoncia básica, cirugía oral y manejo del dolor.</p>
+
+      <div class="mt-10 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/NWa9qRS.png" class="speaker-img" alt="Dr. Javier Cucurella"/>
+          <div class="p-4"><h3 class="font-bold">Dr. Javier Cucurella</h3><p class="text-sm text-slate-400">Odontología y cirugía maxilofacial · AVEPA/SEOVE</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/spjr0FV.png" class="speaker-img" alt="Dra. Pilar Castelló"/>
+          <div class="p-4"><h3 class="font-bold">Dra. Pilar Castelló</h3><p class="text-sm text-slate-400">Odontología y cirugía oral · AVEPA</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/rFyGhKl.png" class="speaker-img" alt="Dr. Juan José Krauss"/>
+          <div class="p-4"><h3 class="font-bold">Dr. Juan José Krauss</h3><p class="text-sm text-slate-400">Odontología veterinaria · Consultorio en CABA</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/53lCqEO.png" class="speaker-img" alt="Dra. Daniela Saccomanno"/>
+          <div class="p-4"><h3 class="font-bold">Dra. Daniela Saccomanno</h3><p class="text-sm text-slate-400">Odontología felina · Docente/Conferencista</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/JPBdTON.png" class="speaker-img" alt="Dra. Alejandra Sepúlveda"/>
+          <div class="p-4"><h3 class="font-bold">Dra. Alejandra Sepúlveda</h3><p class="text-sm text-slate-400">Docente · Odontología Veterinaria</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/zDkPiM3.png" class="speaker-img" alt="Dra. Magaly Wenzel"/>
+          <div class="p-4"><h3 class="font-bold">Dra. Magaly Wenzel</h3><p class="text-sm text-slate-400">Odontología veterinaria · Directora Vet Dental Wenzel / FAMESP</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/9JMONqA.png" class="speaker-img" alt="Dra. Milena Magrin"/>
+          <div class="p-4"><h3 class="font-bold">Dra. Milena Magrin</h3><p class="text-sm text-slate-400">Oncología veterinaria · UNESP</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/F9ZGoWX.png" class="speaker-img" alt="Dr. Mauricio Astúa"/>
+          <div class="p-4"><h3 class="font-bold">Dr. Mauricio Astúa</h3><p class="text-sm text-slate-400">Cirugía y odontología veterinaria</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/6eB2VNh.png" class="speaker-img" alt="Dr. Luis Fernando Olayo"/>
+          <div class="p-4"><h3 class="font-bold">Dr. Luis Fernando Olayo</h3><p class="text-sm text-slate-400">Odontología veterinaria · Director Odontología Veterinaria D’León</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/wlKfl5u.png" class="speaker-img" alt="Dr. Hernando Valles"/>
+          <div class="p-4"><h3 class="font-bold">Dr. Hernando Valles</h3><p class="text-sm text-slate-400">Odontología y cirugía maxilofacial · VetDent-EC</p></div>
+        </div>
+        <div class="glass rounded-xl overflow-hidden">
+          <img loading="lazy" src="https://i.imgur.com/6JRy9so.png" class="speaker-img" alt="Dra. Sonia Madrid"/>
+          <div class="p-4"><h3 class="font-bold">Dra. Sonia Madrid</h3><p class="text-sm text-slate-400">Docente · Odontología Veterinaria · ABOV</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESTRUCTURA -->
+  <section id="estructura" class="section py-16 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">Estructura del Diplomado</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="glass rounded-2xl p-6">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-calendar-days text-cyan-300 text-xl mt-1"></i>
+            <div>
+              <h3 class="font-bold text-white">Formato</h3>
+              <p class="text-slate-300 text-sm mt-1">12 módulos · 40+ clases en vivo. Grabaciones disponibles al día siguiente.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-tooth text-cyan-300 text-xl mt-1"></i>
+            <div>
+              <h3 class="font-bold text-white">Metodología</h3>
+              <p class="text-slate-300 text-sm mt-1">Casos clínicos reales, radiología, checklists, guías descargables y mini-quizzes.</p>
+            </div>
+          </div>
+        </div>
+        <div class="glass rounded-2xl p-6">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-award text-cyan-300 text-xl mt-1"></i>
+            <div>
+              <h3 class="font-bold text-white">Certificación</h3>
+              <p class="text-slate-300 text-sm mt-1">Certificado con aval internacional y firma digital de la Dra. Theresa Fossum.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFICIOS -->
+  <section id="beneficios" class="section py-16 bg-slate-900 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">Beneficios clave</h2>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="glass rounded-xl p-6">
+          <h3 class="font-bold pl-1 text-left"><i class="fa-solid fa-tooth text-[color:var(--gold)] mr-2"></i> Diferenciación rentable</h3>
+          <p class="text-slate-300 text-sm mt-2">Implementa odontología con protocolos claros y paquetes de servicio.</p>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h3 class="font-bold pl-1 text-left"><i class="fa-solid fa-x-ray text-[color:var(--gold)] mr-2"></i> Casos clínicos reales</h3>
+          <p class="text-slate-300 text-sm mt-2">Aprende con RX, fotos intraorales y resolución de complicaciones.</p>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h3 class="font-bold pl-1 text-left"><i class="fa-solid fa-award text-[color:var(--gold)] mr-2"></i> Certificación internacional</h3>
+          <p class="text-slate-300 text-sm mt-2">Firma digital y avales de instituciones aliadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOCIÓN E INVERSIÓN -->
+  <section id="inversion" class="section py-16 bg-yellow-50 text-slate-900">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">Promoción e inversión</h2>
+      <p class="mt-3 text-center">Descuentos válidos hasta el <strong>31 de agosto</strong> y del <strong>1 al 15 de septiembre</strong>.</p>
+      <div class="mt-10 grid md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="text-xl font-bold text-[color:var(--blue)]">Profesionales – Colombia</h3>
+          <ul class="mt-3 space-y-1 text-slate-700">
+            <li>Hasta 31 de agosto: <span class="font-extrabold">$855.000 COP</span> (10% off)</li>
+            <li>1 al 15 de septiembre: <span class="font-extrabold">$902.500 COP</span> (5% off)</li>
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-3">
+            <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank" class="inline-flex items-center gap-2 bg-[color:var(--blue)] text-white px-5 py-3 rounded-lg hover:brightness-110 transition"><i class="fa-brands fa-whatsapp"></i> Inscribirme (Colombia)</a>
+            <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank" class="inline-flex items-center gap-2 border border-slate-300 px-5 py-3 rounded-lg hover:bg-slate-100 transition"><i class="fa-solid fa-user-tie"></i> Hablar con asesor</a>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="text-xl font-bold text-[color:var(--blue)]">Profesionales – Extranjero</h3>
+          <ul class="mt-3 space-y-1 text-slate-700">
+            <li>Hasta 31 de agosto: <span class="font-extrabold">$270 USD</span> (10% off)</li>
+            <li>1 al 15 de septiembre: <span class="font-extrabold">$285 USD</span> (5% off)</li>
+          </ul>
+          <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank" class="mt-5 inline-flex items-center gap-2 bg-[color:var(--blue)] text-white px-5 py-3 rounded-lg hover:brightness-110 transition"><i class="fa-brands fa-whatsapp"></i> Inscribirme (Extranjero)</a>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="text-xl font-bold text-[color:var(--blue)]">Estudiantes – Colombia</h3>
+          <ul class="mt-3 space-y-1 text-slate-700">
+            <li>Hasta 31 de agosto: <span class="font-extrabold">$765.000 COP</span> (10% off)</li>
+            <li>1 al 15 de septiembre: <span class="font-extrabold">$807.500 COP</span> (5% off)</li>
+          </ul>
+          <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank" class="mt-5 inline-flex items-center gap-2 bg-[color:var(--blue)] text-white px-5 py-3 rounded-lg hover:brightness-110 transition"><i class="fa-brands fa-whatsapp"></i> Inscribirme (Estudiante COL)</a>
+        </div>
+        <div class="bg-white rounded-2xl p-6 shadow">
+          <h3 class="text-xl font-bold text-[color:var(--blue)]">Estudiantes – Extranjero</h3>
+          <ul class="mt-3 space-y-1 text-slate-700">
+            <li>Hasta 31 de agosto: <span class="font-extrabold">$225 USD</span> (10% off)</li>
+            <li>1 al 15 de septiembre: <span class="font-extrabold">$237,5 USD</span> (5% off)</li>
+          </ul>
+          <a href="https://wa.me/message/5CXC7KDNNWXPF1" target="_blank" class="mt-5 inline-flex items-center gap-2 bg-[color:var(--blue)] text-white px-5 py-3 rounded-lg hover:brightness-110 transition"><i class="fa-brands fa-whatsapp"></i> Inscribirme (Estudiante EXT)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMA ACADÉMICO -->
+  <section id="programa" class="section py-16 bg-slate-950">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">Programa académico</h2>
+      <p class="mt-3 text-center text-slate-300">12 semanas · 12 módulos · de básico a avanzado</p>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="glass rounded-xl p-6">
+          <h3 class="font-bold text-white">Módulos 1–4 · Fundamentos</h3>
+          <ul class="mt-2 text-slate-300 text-sm space-y-1">
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Anatomía y fisiología oral</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Evaluación clínica y odontograma</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Radiología dental: toma e interpretación</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Profilaxis, raspado y pulido</li>
+          </ul>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h3 class="font-bold text-white">Módulos 5–8 · Manejo clínico</h3>
+          <ul class="mt-2 text-slate-300 text-sm space-y-1">
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Periodoncia y enfermedad periodontal</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Exodoncia simple y quirúrgica</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Endodoncia básica</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Anestesia y analgesia en odontología</li>
+          </ul>
+        </div>
+        <div class="glass rounded-xl p-6">
+          <h3 class="font-bold text-white">Módulos 9–12 · Casos y negocio</h3>
+          <ul class="mt-2 text-slate-300 text-sm space-y-1">
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Trauma oral y complicaciones</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Odontología felina: particularidades</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Protocolos de seguimiento y comunicación clínica</li>
+            <li><i class="fa-solid fa-check mr-2 text-cyan-300"></i>Paquetización de servicios y rentabilidad</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ / CONTACTO -->
+  <section id="faq" class="section py-16 bg-slate-900 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-center">Preguntas frecuentes</h2>
+      <div class="mt-8 grid md:grid-cols-2 gap-4">
+        <details class="glass rounded-xl p-5"><summary class="cursor-pointer font-semibold">¿Las clases son en vivo? ¿Quedan grabadas?</summary><p class="mt-2 text-slate-300">Sí, en vivo con casos clínicos. Las grabaciones se suben al día siguiente y permanecen 8 meses.</p></details>
+        <details class="glass rounded-xl p-5"><summary class="cursor-pointer font-semibold">¿Cómo funciona la certificación?</summary><p class="mt-2 text-slate-300">Certificado con firma digital y aval internacional, tras cumplir los requisitos académicos.</p></details>
+        <details class="glass rounded-xl p-5"><summary class="cursor-pointer font-semibold">¿Incluye materiales?</summary><p class="mt-2 text-slate-300">Guías descargables, checklists, recursos RX y bibliografía por módulo.</p></details>
+        <details class="glass rounded-xl p-5"><summary class="cursor-pointer font-semibold">¿Traducción simultánea?</summary><p class="mt-2 text-slate-300">Contamos con traductora médica profesional para docentes en inglés.</p></details>
+      </div>
+      <div class="text-center mt-10">
+        <a href="https://checkout.wompi.co/l/VPOS_mUXCiU" target="_blank" class="inline-flex items-center gap-2 bg-[color:var(--gold)] text-slate-900 font-bold px-6 py-3 rounded-lg hover:brightness-110 transition"><i class="fa-brands fa-whatsapp"></i> Compra Ahora</a>
+        <p class="text-slate-400 text-sm mt-3">Email: f.geducationalsociety@gmail.com · Tel: +57 (315) 161 6104</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="py-14 bg-gradient-to-r from-cyan-700 to-blue-600 text-white text-center">
+    <h2 class="text-3xl md:text-4xl font-extrabold">¡Cupos limitados! 22 Sep – 7 Dic 2025 · 1ª edición</h2>
+    <p class="mt-2">Aprovecha la preventa y asegura tu lugar.</p>
+    <a href="https://checkout.wompi.co/l/VPOS_mUXCiU"  target="_blank" rel="noopener noreferrer" class="mt-6 inline-flex items-center gap-2 bg-[color:var(--gold)] text-slate-900 font-bold px-6 py-3 rounded-lg hover:brightness-110 transition"><i class="fa-solid fa-ticket"></i> Reservar con preventa</a>
+    <p class="mt-4 text-sm opacity-90">Clases en vivo · Grabaciones en Moodle · Acceso 8 meses</p>
+  </section>
+
+  <!-- BOTÓN flotante WhatsApp -->
+ <a href="https://wa.me/message/5CXC7KDNNWXPF1"
+   target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"
+   class="fixed bottom-5 right-5 z-50 inline-block hover:scale-110 transition">
+  <img src="https://i.imgur.com/Or5tNHl.png" alt="WhatsApp"
+       class="w-14 h-14 rounded-full shadow-lg object-cover" loading="lazy" />
+</a>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 border-t border-white/10 py-8 text-center">
+    <div class="flex flex-col items-center">
+      <img src="https://i.imgur.com/3Cln6GU.png" alt="F&G Logo" class="w-16 h-16 object-contain mb-3"/>
+      <p class="text-slate-400 text-sm">© 2025 F&G Educational Society · 1ª edición. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile drawer
+    const btn = document.getElementById('menuBtn');
+    const drawer = document.getElementById('drawer');
+    btn?.addEventListener('click',()=>{ drawer.classList.toggle('hidden'); });
+
+    // Cerrar drawer al hacer click en un ancla
+    document.querySelectorAll('#drawer a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',()=>{ drawer.classList.add('hidden'); });
+    });
+
+    // Scroll suave con compensación del header pegajoso
+    document.querySelectorAll('a.navlink[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        const id=a.getAttribute('href').slice(1);
+        const target=document.getElementById(id);
+        if(target){
+          e.preventDefault();
+          const header=document.querySelector('header');
+          const offset=(header?header.offsetHeight:80)+4;
+          const y=target.getBoundingClientRect().top + window.pageYOffset - offset;
+          window.scrollTo({top:y,behavior:'smooth'});
+        }
+      });
+    });
+
+    // Countdown preventa (15 septiembre 2025 23:59:59 -05:00)
+    const deadline = new Date('2025-09-15T23:59:59-05:00').getTime();
+    const el = document.getElementById('countdown');
+    function tick(){
+      const now = Date.now();
+      const t = Math.max(0, deadline - now);
+      const d = Math.floor(t/86400000);
+      const h = Math.floor((t%86400000)/3600000);
+      const m = Math.floor((t%3600000)/60000);
+      el && (el.textContent = `${d}d ${h}h ${m}m`);
+    }
+    tick(); setInterval(tick, 60000);
+  </script>
+</body>
+</html>
